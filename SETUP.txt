@@ -1,0 +1,1 @@
+Upload README.md and the entire assets folder to the root of Kaviarasuzedx/Kaviarasuzedx. SVG animations use SMIL, no JavaScript. GitHub or browser settings may suppress animation. External stats and icons are optional and may be unavailable. No live GitHub rendering test performed.
