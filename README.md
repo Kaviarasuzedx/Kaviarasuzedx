@@ -9,11 +9,15 @@
   `OPEN TO GLOBAL REMOTE OPPORTUNITIES`
 </div>
 
-## 01 / Profile
+## I · The Wizard’s Chronicle
+
+![The Wizard’s Chronicle](assets/profile.svg)
 
 I work at the intersection of artificial intelligence, software engineering and visual storytelling. Based in Puducherry, India, I focus on LLM evaluation, multimodal data annotation, computer vision and full-stack AI applications. My creative work spans video editing, motion graphics and UI/UX design.
 
-## 02 / Areas of expertise
+## II · The Four Disciplines
+
+![The Four Disciplines](assets/expertise.svg)
 
 | Discipline | Capabilities |
 | :--- | :--- |
@@ -22,7 +26,9 @@ I work at the intersection of artificial intelligence, software engineering and 
 | **AI & Software Engineering** | RAG, prompt engineering, computer vision, REST APIs, full-stack applications |
 | **Creative Technology** | Cinematic editing, motion graphics, commercials, AI video generation, AI-powered editing, UI/UX |
 
-## 03 / Selected work
+## III · The Enchanted Archives
+
+![The Enchanted Archives](assets/projects.svg)
 
 ### 01 — Crowd Estimation & Vision Pipeline
 Annotated and reviewed high-density image and video datasets, audited occlusion and low-light cases, and built a dashboard with live inference, density maps and human verification.
@@ -46,7 +52,9 @@ Produced product demos and AI reels using frame-accurate cuts, keyframe animatio
 
 [Explore my repositories →](https://github.com/Kaviarasuzedx?tab=repositories)
 
-## 04 / Technology stack
+## IV · The Alchemist’s Toolkit
+
+![The Alchemist’s Toolkit](assets/stack.svg)
 
 | Domain | Tools |
 | :--- | :--- |
@@ -59,7 +67,9 @@ Produced product demos and AI reels using frame-accurate cuts, keyframe animatio
   <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,js,react,fastapi,docker,git,linux,pr,ae,figma&perline=12" alt="Selected technology icons" />
 </div>
 
-## 05 / Education & credentials
+## V · The Academy Records
+
+![The Academy Records](assets/education.svg)
 
 **B.Tech — Computer Science & Engineering** · 2023–2026  
 Manakula Vinayagar Institute of Technology · CGPA 8.15/10
@@ -76,20 +86,23 @@ Sri Manakula Vinayagar Polytechnic College · 88%
 
 </details>
 
-## 06 / Currently exploring
+## VI · Beyond the Known
+
+![Beyond the Known](assets/learning.svg)
 
 Advanced AI agents, LLMs, RAG, AWS/GCP, DevOps, CI/CD, system design and scalable architectures.
 
-<details>
-<summary><b>GitHub activity & language statistics</b></summary>
-<br />
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Kaviarasuzedx&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=D4AF77&amp;icon_color=D4AF77" alt="GitHub statistics" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaviarasuzedx&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=D4AF77" alt="Most used languages" width="42%" />
-</div>
-</details>
+## VII · The Living Ledger
 
-## 07 / Let's collaborate
+![GitHub activity](assets/activity.svg)
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Kaviarasuzedx&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=D5B36B&amp;icon_color=D5B36B" alt="GitHub statistics" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaviarasuzedx&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=D5B36B" alt="Most used languages" width="42%" />
+</div>
+
+## VIII · Send an Owl
+
+![Contact](assets/contact.svg)
 
 Open to remote opportunities in AI training, LLM evaluation, data annotation, AI engineering and creative production.
 
