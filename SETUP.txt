@@ -1,0 +1,1 @@
+Upload README.md and the assets directory to the root of your GitHub profile repository. SVG motion is automatic in compatible viewers; GitHub live rendering has not been tested. External icons and analytics may depend on third-party uptime.
