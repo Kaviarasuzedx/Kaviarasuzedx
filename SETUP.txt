@@ -1,1 +1,0 @@
-Upload README.md and the assets directory to your profile repository. SVG artwork includes native SMIL animation; GitHub live rendering has not been tested. No external fonts or JavaScript required.
