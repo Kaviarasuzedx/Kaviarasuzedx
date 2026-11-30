@@ -80,7 +80,7 @@ class Kaviarasu:
 
 <br />
 
-<img src="assets/section-5.svg" width="100%" alt="Education and certifications" />
+
 
 
 
