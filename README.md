@@ -82,9 +82,7 @@ class Kaviarasu:
 
 <img src="assets/section-5.svg" width="100%" alt="Education and certifications" />
 
-<img src="assets/education.svg" width="100%" alt="B.Tech in Computer Science and Engineering at Manakula Vinayagar Institute of Technology, 2023 to 2026, CGPA 8.15 out of 10. Diploma in Computer Science and Engineering at Sri Manakula Vinayagar Polytechnic College, 2020 to 2023, 88 percent. Certifications: IBM SkillsBuild Data Science, MongoDB schema design and aggregation pipelines, VEI Technology UI/UX design and prototyping." />
 
-<br />
 
 <img src="assets/section-6.svg" width="100%" alt="Currently exploring" />
 
