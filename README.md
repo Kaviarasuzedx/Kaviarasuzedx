@@ -45,17 +45,7 @@ class Kaviarasu:
 
 <br />
 
-<img src="assets/section-3.svg" width="100%" alt="Selected projects" />
 
-<img src="assets/project-1.svg" width="100%" alt="Project 1" />
-
-<img src="assets/project-2.svg" width="100%" alt="Project 2" />
-
-<img src="assets/project-3.svg" width="100%" alt="Project 3" />
-
-<img src="assets/project-4.svg" width="100%" alt="Project 4" />
-
-<br />
 
 <img src="assets/section-4.svg" width="100%" alt="Technology stack" />
 
