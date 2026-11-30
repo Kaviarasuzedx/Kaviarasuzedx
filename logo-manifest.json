@@ -1,0 +1,23 @@
+{
+  "Kling AI": "kling",
+  "Runway": "runway",
+  "Seedance": "seedance",
+  "Google Flow": "googleflow",
+  "Higgsfield": "higgsfield",
+  "Adobe Firefly": "firefly",
+  "ChatGPT Images": "chatgptimages",
+  "Nano Banana": "nanobanana",
+  "ElevenLabs": "elevenlabs",
+  "Adobe Podcast": "adobepodcast",
+  "Autodesk Flow Studio": "autodeskflowstudio",
+  "CVAT": "cvat",
+  "Label Studio": "labelstudio",
+  "Labelbox": "labelbox",
+  "Roboflow": "roboflow",
+  "Encord": "encord",
+  "OpenCV": "opencv",
+  "FFmpeg": "ffmpeg",
+  "Hugging Face": "huggingface",
+  "ComfyUI": "comfyui",
+  "Python": "python"
+}

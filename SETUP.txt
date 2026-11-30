@@ -1,0 +1,25 @@
+Upload README.md and assets/ to your GitHub profile repository. Open assets/tool-marquee.svg in a browser to see the animation. Four rows move right to left at 32, 43, 25 and 36 px/s, with different starting offsets. No JavaScript.
+
+Icon provenance:
+Kling AI: custom illustrative pictogram, not official logo
+Runway: custom illustrative pictogram, not official logo
+Seedance: custom illustrative pictogram, not official logo
+Google Flow: custom illustrative pictogram, not official logo
+Higgsfield: custom illustrative pictogram, not official logo
+Adobe Firefly: custom illustrative pictogram, not official logo
+ChatGPT Images: existing embedded mark (parent mark for Nano Banana, Autodesk Flow Studio)
+Nano Banana: existing embedded mark (parent mark for Nano Banana, Autodesk Flow Studio)
+ElevenLabs: existing embedded mark (parent mark for Nano Banana, Autodesk Flow Studio)
+Adobe Podcast: custom illustrative pictogram, not official logo
+Autodesk Flow Studio: existing embedded mark (parent mark for Nano Banana, Autodesk Flow Studio)
+CVAT: custom illustrative pictogram, not official logo
+Label Studio: custom illustrative pictogram, not official logo
+Labelbox: custom illustrative pictogram, not official logo
+Roboflow: existing embedded mark (parent mark for Nano Banana, Autodesk Flow Studio)
+Encord: custom illustrative pictogram, not official logo
+OpenCV: existing embedded mark (parent mark for Nano Banana, Autodesk Flow Studio)
+FFmpeg: existing embedded mark (parent mark for Nano Banana, Autodesk Flow Studio)
+Hugging Face: existing embedded mark (parent mark for Nano Banana, Autodesk Flow Studio)
+ComfyUI: custom illustrative pictogram, not official logo
+Python: existing embedded mark (parent mark for Nano Banana, Autodesk Flow Studio)
+Live GitHub rendering not tested.
