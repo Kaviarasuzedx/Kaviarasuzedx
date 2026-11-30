@@ -1,0 +1,11 @@
+Upload README.md and the assets/ folder to your GitHub profile repository (Kaviarasuzedx/Kaviarasuzedx).
+
+All animations are pure SVG/CSS (no JavaScript), so they play on GitHub. Open any file in assets/ in a browser to preview it.
+Animations respect the viewer's "reduce motion" setting.
+
+To change the design, edit build_design.py and run: python build_design.py
+(It regenerates hero.svg, section-*.svg, module-*.svg, project-*.svg, tools-ticker.svg, education.svg, exploring.svg and footer.svg.)
+
+Optional: tools-ticker.svg shows tool names only. If you want real logos, supply verified originals in assets/logos
+(see logo-manifest.json), run build_marquee.py, and add the resulting assets/tool-marquee.svg to the README.
+Live GitHub rendering of the third-party stat cards depends on those services being online.
