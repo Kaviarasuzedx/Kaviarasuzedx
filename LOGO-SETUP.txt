@@ -1,2 +1,0 @@
-Original logo edition — source/build kit, not a finished logo collection.
-Run python build_marquee.py with internet access. Candidate logos from Lobe Icons and Simple Icons must be checked against official branding. Supply missing product-specific SVG or PNG originals in assets/logos using logo-manifest.json. No invented icons or parent-brand substitutions. Original logo colors are preserved on a black and gold frame. When satisfied, uncomment the image in README.md and upload the folder contents to GitHub. Live rendering not tested.
