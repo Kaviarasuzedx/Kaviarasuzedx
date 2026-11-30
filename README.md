@@ -82,8 +82,6 @@ class Kaviarasu:
 
 
 
-
-
 <img src="assets/section-6.svg" width="100%" alt="Currently exploring" />
 
 <img src="assets/exploring.svg" width="100%" alt="Currently exploring: advanced AI agents, LLMs and RAG; AWS, GCP, Docker, DevOps and CI/CD; system design and scalable architectures." />
